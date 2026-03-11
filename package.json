@@ -15,13 +15,13 @@
     "antd": "^6.3.2",
     "axios": "^1.13.6",
     "codemirror": "^6.0.2",
-    "cytoscape": "^3.33.1",
     "dayjs": "^1.11.19",
     "katex": "^0.16.38",
     "mathjax": "^4.1.1",
     "react": "^19.2.0",
-    "react-cytoscapejs": "^2.0.0",
     "react-dom": "^19.2.0",
+    "vis-data": "^8.0.3",
+    "vis-network": "^10.0.2",
     "zustand": "^5.0.11"
   },
   "devDependencies": {

@@ -5,8 +5,23 @@
 
 .ant-layout {
   height: 100vh;
+  overflow: hidden;
 }
 
 .ant-layout-content {
-  overflow: auto;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-spin {
+  flex: 1 !important;
+  display: flex !important;
+}
+
+.ant-spin-container {
+  flex: 1;
+  display: flex;
+  width: 100%;
 }

@@ -52,20 +52,41 @@ function App() {
   };
 
   return (
-    <Layout style={{ height: '100vh' }}>
-      <Header style={{ background: '#001529', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <h1 style={{ margin: 0, color: '#fff' }}>📓 Cloud Notes</h1>
+    <Layout style={{ height: '100vh', display: 'flex', flexDirection: 'column' }}>
+      <Header 
+        style={{ 
+          background: '#001529', 
+          color: '#fff', 
+          display: 'flex', 
+          alignItems: 'center', 
+          justifyContent: 'space-between',
+          padding: '0 24px',
+          flexShrink: 0,
+        }}
+      >
+        <h1 style={{ margin: 0, color: '#fff', fontSize: '20px' }}>📓 Cloud Notes</h1>
         <Button type="primary" icon={<PlusOutlined />} onClick={() => setIsModalOpen(true)}>
           新建类别
         </Button>
       </Header>
 
-      <Content style={{ padding: '24px', background: '#fff' }}>
-        <Spin spinning={isLoading}>
-          <MindMap
-            onNodeClick={(nodeId) => console.log('Clicked node:', nodeId)}
-            onNodeDoubleClick={(nodeId) => console.log('Double clicked node:', nodeId)}
-          />
+      <Content 
+        style={{ 
+          flex: 1, 
+          padding: '24px', 
+          background: '#fff',
+          overflow: 'hidden',
+          display: 'flex',
+          flexDirection: 'column',
+        }}
+      >
+        <Spin spinning={isLoading} style={{ flex: 1, display: 'flex' }}>
+          <div style={{ flex: 1, width: '100%' }}>
+            <MindMap
+              onNodeClick={(nodeId) => console.log('Clicked node:', nodeId)}
+              onNodeDoubleClick={(nodeId) => console.log('Double clicked node:', nodeId)}
+            />
+          </div>
         </Spin>
       </Content>
 
